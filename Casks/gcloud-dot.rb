@@ -1,6 +1,6 @@
 cask "gcloud-dot" do
-  version "1.1.11"
-  sha256 "68edd31730dce6451215e9b11ed246d635527e06f22390d5449deed01ff0f87a"
+  version "1.1.12"
+  sha256 "fa3ad209500f924302f15371f80c00cbe86ecf725a32e939718241dea04489a1"
 
   url "https://github.com/nicglazkov/gcloud-dot/releases/download/v#{version}/GCloud-Dot-#{version}.dmg",
       verified: "github.com/nicglazkov/gcloud-dot/"

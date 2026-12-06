@@ -1,6 +1,6 @@
 cask "jotbay" do
-  version "1.11.0"
-  sha256 "5ebba6e0dd928f18a61e82c41dd19621dd6b6a5b7489a595b1c6013dd5673573"
+  version "1.11.1"
+  sha256 "f2cd2e49c0d3acfabb8978b44ab2a4ce1da5d7b4fe3efa9105675bb2facf21ba"
 
   url "https://github.com/nicglazkov/jotbay/releases/download/v#{version}/Jotbay.dmg",
       verified: "github.com/nicglazkov/jotbay/"
