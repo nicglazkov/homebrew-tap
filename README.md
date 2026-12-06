@@ -7,10 +7,10 @@ notarized by Apple, and built universal for Apple silicon and Intel.
 
 | Cask | What it does | Version |
 |---|---|---|
-| [**jotbay**](https://nicglazkov.github.io/jotbay/) | Keeps a folder of markdown notes in sync across every machine you own | 1.11.0 |
-| [**pixel-audio-bridge**](https://github.com/nicglazkov/pixel-audio-bridge) | Plays your Android phone's audio through whatever your Mac is already playing to | 1.3.0 |
+| [**jotbay**](https://nicglazkov.github.io/jotbay/) | Keeps a folder of markdown notes in sync across every machine you own | 1.11.1 |
+| [**pixel-audio-bridge**](https://github.com/nicglazkov/pixel-audio-bridge) | Plays your Android phone's audio through whatever your Mac is already playing to | 1.3.1 |
 | [**overhang**](https://github.com/nicglazkov/overhang) | Recovers the menu bar icons macOS hides behind the notch | 0.5.3 |
-| [**gcloud-dot**](https://nicglazkov.github.io/gcloud-dot/) | Shows in the menu bar whether your gcloud credentials are still alive, and learns how long your sessions last | 1.1.11 |
+| [**gcloud-dot**](https://nicglazkov.github.io/gcloud-dot/) | Shows in the menu bar whether your gcloud credentials are still alive, and learns how long your sessions last | 1.1.12 |
 
 ## Install
 

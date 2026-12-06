@@ -1,6 +1,6 @@
 cask "pixel-audio-bridge" do
-  version "1.3.0"
-  sha256 "218b6c4d1409b8856f477ca6225d279ecf41219baa6404bb2e752ba6508a65c3"
+  version "1.3.1"
+  sha256 "6d74e6ad5c3f4917cf1ddc31cdbec804796b842df591cca2208c8a59d6d460e5"
 
   url "https://github.com/nicglazkov/pixel-audio-bridge/releases/download/v#{version}/PixelAudioBridge.dmg",
       verified: "github.com/nicglazkov/pixel-audio-bridge/"
